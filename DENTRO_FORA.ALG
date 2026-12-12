@@ -19,7 +19,7 @@ Inicio
     escreval("Digite um numero: ")
     leia(x)
   
-    se x > 10 entao
+    se (x >= 10) e (x <= 20) entao
       fora <- fora + 1
     senao
       dentro <- dentro + 1
